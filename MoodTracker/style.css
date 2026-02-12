@@ -1,0 +1,51 @@
+body{
+    background-color: black;
+}
+.Calendar{
+    width: 340px;
+    background-color: brown;
+    padding: 10px;
+}
+
+/* Header */
+#header{
+    display: flex;
+    justify-content: center;
+    color: wheat;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Weekday labels */
+#weekDays{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    text-align: center;
+    color: white;
+    margin-bottom: 6px;
+}
+
+/* Dates grid */
+#dates{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+}
+
+/* Each day cell */
+.divas{
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: wheat;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.allModes{
+    display: flex;
+    /* height: ;    */
+}
+.allModes{
+    display: none;
+}
